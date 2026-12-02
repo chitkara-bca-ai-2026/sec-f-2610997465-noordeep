@@ -48,4 +48,4 @@ while True:
         break
 
     else:
-        print("[ERROR] Invalid choice! Please enter a number from 1 to 5.")
+        print("Error ")
